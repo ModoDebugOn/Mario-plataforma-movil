@@ -1,0 +1,8 @@
+{
+    "name": "Platform.Application",
+    "rootNamespace": "Platform.Application",
+    "references": ["Platform.Domain"],
+    "includePlatforms": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

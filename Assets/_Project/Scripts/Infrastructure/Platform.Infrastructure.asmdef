@@ -1,0 +1,8 @@
+{
+    "name": "Platform.Infrastructure",
+    "rootNamespace": "Platform.Infrastructure",
+    "references": ["Platform.Domain", "Platform.Application", "Platform.Presentation", "Unity.InputSystem"],
+    "includePlatforms": [],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
